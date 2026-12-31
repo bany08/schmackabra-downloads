@@ -1,7 +1,7 @@
 # Schmackabra
 
-Rezeptverwaltung für die Küche: Rezepte von Webseiten übernehmen oder selbst eintragen, Mengen umrechnen, Einkaufsliste, Drucken, Teilen
-und Abgleich zwischen deinen Geräten. Ohne Konto und ohne Anmeldung, deine Rezepte liegen auf deinem Rechner.
+Rezeptverwaltung für die Küche: eigene Rezepte sammeln, Mengen umrechnen, Einkaufsliste, Drucken, Teilen und Abgleich zwischen deinen
+Geräten. Ohne Konto, ohne Anmeldung und ohne Server: Alles liegt auf deinem Rechner und funktioniert dort für sich allein.
 
 ![Rezeptsammlung als Liste](bilder/rezepte.png)
 
@@ -9,10 +9,11 @@ und Abgleich zwischen deinen Geräten. Ohne Konto und ohne Anmeldung, deine Reze
 
 **Rezepte sammeln**
 
-- Rezepte von vielen Rezeptseiten übernehmen: Adresse einfügen, prüfen, speichern. Die Quelle bleibt immer dabei.
 - Eigene Rezepte eintragen, mit Vorbereitung, Zubereitung, Serviertipps und Notizen. Jeder Schritt kann Dauer, Temperatur und Ofen-Modus haben.
 - Bis zu 10 Bilder je Rezept, aus einer Datei oder der Zwischenablage.
 - Kategorien, Küchengeräte, Ernährungsform, Allergene, Nährwerte und Sterne. Eigene Kategorien und Geräte sind möglich.
+- Eigene Rezepte oder solche, die du für dich nutzen darfst, auch von Webseiten übernehmen: Adresse einfügen, prüfen, speichern. Die Quelle
+  bleibt immer dabei. Bitte beachte das Urheberrecht und die Nutzungsbedingungen der jeweiligen Seite.
 
 **Finden und kochen**
 
@@ -27,7 +28,8 @@ und Abgleich zwischen deinen Geräten. Ohne Konto und ohne Anmeldung, deine Reze
 **Einkaufen**
 
 - Zutaten mit einem Klick auf die Einkaufsliste. Gleiche Zutaten werden zusammengezählt, und du siehst, für welches Rezept sie sind.
-- Übergabe an die Einkaufs-App Bring. Für die Einkaufsliste und eigene Rezepte braucht das einen eigenen Server, siehe unten.
+- Auf Wunsch Übergabe an die Einkaufs-App Bring. Nur dafür ist bei der Einkaufsliste und eigenen Rezepten ein eigener Server nötig, weil
+  Bring die Zutaten aus dem Internet abholt. Die Einkaufsliste in Schmackabra selbst braucht keinen.
 
 ![Einkaufsliste](bilder/einkaufsliste.png)
 
@@ -39,12 +41,13 @@ und Abgleich zwischen deinen Geräten. Ohne Konto und ohne Anmeldung, deine Reze
 **Auf mehreren Geräten**
 
 - **Im Heimnetz:** Einschalten, Code mit dem Handy scannen, und Rezepte und Einkaufsliste öffnen sich dort im Browser, solange das
-  Programm am Rechner läuft. Zugang hat nur, wer den Code oder den Schlüssel kennt.
-- **Überall:** Ein eigener Server hält alle Geräte mit Schmackabra auf demselben Stand. Dafür reicht gewöhnlicher Webspace mit PHP und
-  https; Server und Anleitung sind im Programm enthalten. Einen zentralen Server gibt es nicht.
+  Programm auf dem Rechner läuft. Zugang hat nur, wer den Code oder den Schlüssel kennt.
+- **Überall (freiwillig):** Ein eigener Server hält alle Geräte mit Schmackabra auf demselben Stand. Dafür reicht ein gewöhnlicher Webspace
+  mit PHP und einer sicheren Adresse (https). Die Dateien für den Server und eine Anleitung sind im Programm enthalten. Einen zentralen
+  Server gibt es nicht.
 - **Ohne Server:** Alle Rezepte samt Bildern als Sicherungsdatei speichern und auf einem anderen Rechner einspielen.
 
-| Rezept am Handy | Einkaufsliste am Handy |
+| Rezept auf dem Handy | Einkaufsliste auf dem Handy |
 |---|---|
 | <img src="bilder/handy-rezept.png" alt="Rezept im Browser des Handys" width="260"> | <img src="bilder/handy-einkaufsliste.png" alt="Einkaufsliste im Browser des Handys" width="260"> |
 
