@@ -1,7 +1,58 @@
 # Schmackabra
 
 Rezeptverwaltung für die Küche: Rezepte von Webseiten übernehmen oder selbst eintragen, Mengen umrechnen, Einkaufsliste, Drucken, Teilen
-und Abgleich zwischen deinen Geräten.
+und Abgleich zwischen deinen Geräten. Ohne Konto und ohne Anmeldung, deine Rezepte liegen auf deinem Rechner.
+
+![Rezeptsammlung als Liste](bilder/rezepte.png)
+
+## Was Schmackabra kann
+
+**Rezepte sammeln**
+
+- Rezepte von vielen Rezeptseiten übernehmen: Adresse einfügen, prüfen, speichern. Die Quelle bleibt immer dabei.
+- Eigene Rezepte eintragen, mit Vorbereitung, Zubereitung, Serviertipps und Notizen. Jeder Schritt kann Dauer, Temperatur und Ofen-Modus haben.
+- Bis zu 10 Bilder je Rezept, aus einer Datei oder der Zwischenablage.
+- Kategorien, Küchengeräte, Ernährungsform, Allergene, Nährwerte und Sterne. Eigene Kategorien und Geräte sind möglich.
+
+**Finden und kochen**
+
+- Nach Namen oder nach Zutaten suchen, nach Kategorien filtern, als Kacheln oder als sortierbare Liste.
+- Mengen auf jede Personenzahl umrechnen.
+- Helle und dunkle Darstellung.
+
+| Mengen umrechnen | Dunkle Darstellung |
+|---|---|
+| ![Rezept, umgerechnet auf 6 Stück](bilder/rezept.png) | ![Zubereitung in dunkler Darstellung](bilder/dunkel.png) |
+
+**Einkaufen**
+
+- Zutaten mit einem Klick auf die Einkaufsliste. Gleiche Zutaten werden zusammengezählt, und du siehst, für welches Rezept sie sind.
+- Übergabe an die Einkaufs-App Bring. Für die Einkaufsliste und eigene Rezepte braucht das einen eigenen Server, siehe unten.
+
+![Einkaufsliste](bilder/einkaufsliste.png)
+
+**Drucken und teilen**
+
+- Rezepte als PDF im Format A4, als Text oder als Datei, die andere wieder in Schmackabra einlesen können.
+- Als Link, der 30 Tage gilt (mit eigenem Server oder im Heimnetz). Notizen und Sterne bleiben privat.
+
+**Auf mehreren Geräten**
+
+- **Im Heimnetz:** Einschalten, Code mit dem Handy scannen, und Rezepte und Einkaufsliste öffnen sich dort im Browser, solange das
+  Programm am Rechner läuft. Zugang hat nur, wer den Code oder den Schlüssel kennt.
+- **Überall:** Ein eigener Server hält alle Geräte mit Schmackabra auf demselben Stand. Dafür reicht gewöhnlicher Webspace mit PHP und
+  https; Server und Anleitung sind im Programm enthalten. Einen zentralen Server gibt es nicht.
+- **Ohne Server:** Alle Rezepte samt Bildern als Sicherungsdatei speichern und auf einem anderen Rechner einspielen.
+
+| Rezept am Handy | Einkaufsliste am Handy |
+|---|---|
+| <img src="bilder/handy-rezept.png" alt="Rezept im Browser des Handys" width="260"> | <img src="bilder/handy-einkaufsliste.png" alt="Einkaufsliste im Browser des Handys" width="260"> |
+
+**Mit KI, wenn du möchtest**
+
+- KI-Programme wie Claude Code können Rezepte aus Scans, Fotos oder Textdateien eintragen und in deiner Sammlung nach Kochideen suchen.
+  Zwei fertige Anleitungen (Skills) dafür liegen bei. Löschen kann die KI nichts. Sie sieht dabei deine Rezepte und Notizen.
+- Ohne diese Einrichtung hat keine KI Zugang.
 
 ## Herunterladen
 
