@@ -10,7 +10,7 @@ Geräten. Ohne Konto, ohne Anmeldung und ohne Server: Alles liegt auf deinem Rec
 **Rezepte sammeln**
 
 - Eigene Rezepte eintragen, mit Vorbereitung, Zubereitung, Serviertipps und Notizen. Jeder Schritt kann Dauer, Temperatur und Ofen-Modus haben.
-- Bis zu 10 Bilder je Rezept, aus einer Datei oder der Zwischenablage.
+- Bis zu 10 Bilder je Rezept, aus einer Datei oder der Zwischenablage. Ein Bild kann auch direkt bei einem Arbeitsschritt stehen.
 - Kategorien, Küchengeräte, Ernährungsform, Allergene, Nährwerte und Sterne. Eigene Kategorien und Geräte sind möglich.
 - Eigene Rezepte oder solche, die du für dich nutzen darfst, auch von Webseiten übernehmen: Adresse einfügen, prüfen, speichern. Die Quelle
   bleibt immer dabei. Bitte beachte das Urheberrecht und die Nutzungsbedingungen der jeweiligen Seite.
@@ -28,6 +28,8 @@ Geräten. Ohne Konto, ohne Anmeldung und ohne Server: Alles liegt auf deinem Rec
 **Einkaufen**
 
 - Zutaten mit einem Klick auf die Einkaufsliste. Gleiche Zutaten werden zusammengezählt, und du siehst, für welches Rezept sie sind.
+- Kommen mehr Gäste oder fällt ein Essen aus? Ein Rezept lässt sich auf der Liste auf andere Portionen umstellen oder ganz herunternehmen. Was
+  du schon abgehakt oder von Hand eingetragen hast, bleibt stehen.
 - Auf Wunsch Übergabe an die Einkaufs-App Bring. Nur dafür ist bei der Einkaufsliste und eigenen Rezepten ein eigener Server nötig, weil
   Bring die Zutaten aus dem Internet abholt. Die Einkaufsliste in Schmackabra selbst braucht keinen.
 
@@ -35,7 +37,7 @@ Geräten. Ohne Konto, ohne Anmeldung und ohne Server: Alles liegt auf deinem Rec
 
 **Drucken und teilen**
 
-- Rezepte als PDF im Format A4, als Text oder als Datei, die andere wieder in Schmackabra einlesen können.
+- Rezepte als PDF im Format A4 mit Bildern, als Text oder als Datei, die andere wieder in Schmackabra einlesen können.
 - Als Link, der 30 Tage gilt (mit eigenem Server oder im Heimnetz). Notizen und Sterne bleiben privat.
 
 **Auf mehreren Geräten**
