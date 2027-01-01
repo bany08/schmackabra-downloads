@@ -1,0 +1,29 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64
+Codename: stable
+Components: main
+Date: Fri, 01 Jan 2027 21:46:58 +0000
+Label: Schmackabra
+Origin: Schmackabra
+Suite: stable
+MD5Sum:
+ 0eeaefc4415654bbad13d174faaf1606             1075 main/binary-amd64/Packages
+ 0abbe7b4b49f62347ceacae931fd99ca              703 main/binary-amd64/Packages.gz
+SHA1:
+ 0121b4c76334fdc1a10f9f6c4e8c8bc7b0d05d78             1075 main/binary-amd64/Packages
+ f3f24e7e5c3b7925b3e1877e505810f6127b77dc              703 main/binary-amd64/Packages.gz
+SHA256:
+ 2f6375acb4e3ecc2633f6573a3ef2eb507869de8bad3474568054a85d2bb9583             1075 main/binary-amd64/Packages
+ 5a2059a8ffbcb9ab14725265fa65d96e0d52db0819180e8b3b3626c361189d3a              703 main/binary-amd64/Packages.gz
+SHA512:
+ 76e465e30a851b5bd496513bb6102ccea8ac7c27fce0f37a77e8c3616bca17c4fb5155a2f48576e0bf49e78a535f2dca9f7a9999d4864f106152d3e43648f286             1075 main/binary-amd64/Packages
+ 26b126d15171daa2073610b90281993ac492992a988f20a25ca7ddc09bf67b2ea4b463935048e03cbca06cb2b4e71edf61ad5437d2769dd6f8738a1d23f1f9e0              703 main/binary-amd64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQQSI+O1PvUknhpNwytv/pQZ1F+tIwUCazge0gAKCRBv/pQZ1F+t
+I4cIAP0QlLCnDMr4MAUEdKStQU0h+ZHQuNKLvfUsAFxpZwxkZwEAhRIeO0AnoTpr
+/7LE+U0lJGqsCDNyE50ZnRiCww3Czg4=
+=rOpB
+-----END PGP SIGNATURE-----

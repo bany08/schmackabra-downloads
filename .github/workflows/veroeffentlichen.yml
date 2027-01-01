@@ -1,0 +1,26 @@
+# Läuft im öffentlichen Repository: Legt die fertigen Programme aus dem Zweig gh-pages als Version unter "Releases" ab.
+name: Version anlegen
+
+on:
+  push:
+    branches: [gh-pages]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-24.04
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - run: |
+          tag="v$(cat version.txt)"
+          gh release view "$tag" > /dev/null 2>&1 ||
+            gh release create "$tag" --target main --draft --title "Schmackabra ${tag#v}" --notes-file hinweise.md
+          gh release upload "$tag" dateien/* --clobber
+          gh release edit "$tag" --draft=false --latest

@@ -1,0 +1,22 @@
+Package: schmackabra
+Architecture: amd64
+Version: 0.3.0
+Priority: optional
+Section: utils
+Maintainer: bany08 <2777743+bany08@users.noreply.github.com>
+Installed-Size: 36958
+Depends: libc6 (>= 2.39), libgcc-s1, libegl1, libfontconfig1, libgl1, libwayland-client0, libwayland-egl1, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxkbcommon0, libxkbcommon-x11-0, xdg-utils
+Recommends: libvulkan1, xdg-desktop-portal
+Filename: pool/schmackabra_0.3.0_amd64.deb
+Size: 10882552
+MD5sum: 4f44658c6d8f77496e8567ecb5710187
+SHA1: 92badab842e923f34bf82c26fc3dd634dff99a41
+SHA256: d7b63ebb065a649c5aa519a45c2a6e2cea7c8ef5accd5136776d0739d9aef6a5
+SHA512: 821de94dff52948a92d509b45a3a7a5f21d4c82131e2a1d3fb7ab5bb45fb19be1a2a6cc377a77d95dfbd84468fe6df4bd24ea53ee276eaaeed35fe794beea757
+Homepage: https://github.com/bany08/schmackabra-downloads
+Description: Rezeptverwaltung für die Küche
+ Sammelt eigene Rezepte, rechnet Mengen um, führt eine
+ Einkaufsliste, druckt und teilt Rezepte und gleicht Geräte ab.
+ .
+ Recipe manager: collecting, scaling, shopping list, printing, sharing, sync.
+
